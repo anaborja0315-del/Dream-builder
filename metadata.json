@@ -1,0 +1,6 @@
+{
+  "name": "Dream Builder",
+  "description": "De la idea a un plan de ejecución en segundos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
